@@ -84876,7 +84876,7 @@
         ]
     },
     "2026-11-29": {
-        "date": "2026-11-29 16:18",
+        "date": "2026-11-29 17:48",
         "terrestrial": [
             {
                 "rank": "1",
@@ -84934,13 +84934,13 @@
             },
             {
                 "rank": "10",
-                "program": "특파원보고세계는지금",
+                "program": "남북의창",
                 "channel": "KBS1",
                 "rate": "3.7"
             },
             {
                 "rank": "10",
-                "program": "남북의창",
+                "program": "특파원보고세계는지금",
                 "channel": "KBS1",
                 "rate": "3.7"
             },
@@ -84952,13 +84952,13 @@
             },
             {
                 "rank": "13",
-                "program": "정답없는토크쇼인생퀴즈",
+                "program": "KBS뉴스광장2부",
                 "channel": "KBS1",
                 "rate": "3.3"
             },
             {
                 "rank": "13",
-                "program": "KBS뉴스광장2부",
+                "program": "정답없는토크쇼인생퀴즈",
                 "channel": "KBS1",
                 "rate": "3.3"
             },
