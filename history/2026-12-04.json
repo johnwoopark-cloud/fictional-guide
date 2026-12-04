@@ -1,5 +1,5 @@
 {
-    "date": "2026-12-04 11:00",
+    "date": "2026-12-04 20:31",
     "terrestrial": [
         {
             "rank": "1",
@@ -93,6 +93,12 @@
         },
         {
             "rank": "16",
+            "program": "SBS8뉴스",
+            "channel": "SBS",
+            "rate": "2.4"
+        },
+        {
+            "rank": "16",
             "program": "무엇이든물어보세요",
             "channel": "KBS1",
             "rate": "2.4"
@@ -104,12 +110,6 @@
             "rate": "2.4"
         },
         {
-            "rank": "16",
-            "program": "SBS8뉴스",
-            "channel": "SBS",
-            "rate": "2.4"
-        },
-        {
             "rank": "19",
             "program": "KBS뉴스광장1부",
             "channel": "KBS1",
@@ -117,8 +117,8 @@
         },
         {
             "rank": "20",
-            "program": "KBS뉴스5",
-            "channel": "KBS1",
+            "program": "실화탐사대",
+            "channel": "MBC",
             "rate": "2.1"
         }
     ],
