@@ -1,16 +1,16 @@
 {
-    "date": "2026-12-05 13:20",
+    "date": "2026-12-05 16:38",
     "terrestrial": [
-        {
-            "rank": "1",
-            "program": "엄마가미쳤어요",
-            "channel": "KBS1",
-            "rate": "10.5"
-        },
         {
             "rank": "1",
             "program": "굿파트너2",
             "channel": "SBS",
+            "rate": "10.5"
+        },
+        {
+            "rank": "1",
+            "program": "엄마가미쳤어요",
+            "channel": "KBS1",
             "rate": "10.5"
         },
         {
@@ -87,12 +87,6 @@
         },
         {
             "rank": "15",
-            "program": "2TV생생정보",
-            "channel": "KBS2",
-            "rate": "3.4"
-        },
-        {
-            "rank": "15",
             "program": "KBS뉴스7",
             "channel": "KBS1",
             "rate": "3.4"
@@ -107,6 +101,12 @@
             "rank": "15",
             "program": "무엇이든해줄지니비서진",
             "channel": "SBS",
+            "rate": "3.4"
+        },
+        {
+            "rank": "15",
+            "program": "2TV생생정보",
+            "channel": "KBS2",
             "rate": "3.4"
         },
         {
