@@ -87459,7 +87459,7 @@
         ]
     },
     "2026-12-06": {
-        "date": "2026-12-06 12:55",
+        "date": "2026-12-06 16:25",
         "terrestrial": [
             {
                 "rank": "1",
@@ -87505,25 +87505,25 @@
             },
             {
                 "rank": "8",
-                "program": "문무",
-                "channel": "KBS2",
-                "rate": "4.9"
-            },
-            {
-                "rank": "8",
                 "program": "굿파트너2<재>",
                 "channel": "SBS",
                 "rate": "4.9"
             },
             {
+                "rank": "8",
+                "program": "문무",
+                "channel": "KBS2",
+                "rate": "4.9"
+            },
+            {
                 "rank": "10",
-                "program": "KBS9시뉴스",
+                "program": "정답없는토크쇼인생퀴즈",
                 "channel": "KBS1",
                 "rate": "4.3"
             },
             {
                 "rank": "10",
-                "program": "정답없는토크쇼인생퀴즈",
+                "program": "KBS9시뉴스",
                 "channel": "KBS1",
                 "rate": "4.3"
             },
