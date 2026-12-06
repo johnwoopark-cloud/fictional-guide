@@ -87459,7 +87459,7 @@
         ]
     },
     "2026-12-06": {
-        "date": "2026-12-06 16:25",
+        "date": "2026-12-06 17:54",
         "terrestrial": [
             {
                 "rank": "1",
@@ -87541,14 +87541,14 @@
             },
             {
                 "rank": "14",
-                "program": "살림하는남자들",
-                "channel": "KBS2",
+                "program": "KBS뉴스(09:30)",
+                "channel": "KBS1",
                 "rate": "3.8"
             },
             {
                 "rank": "14",
-                "program": "KBS뉴스(09:30)",
-                "channel": "KBS1",
+                "program": "살림하는남자들",
+                "channel": "KBS2",
                 "rate": "3.8"
             },
             {
@@ -87577,7 +87577,7 @@
             },
             {
                 "rank": "20",
-                "program": "동행",
+                "program": "동물의왕국",
                 "channel": "KBS1",
                 "rate": "3.1"
             }
