@@ -1,5 +1,5 @@
 {
-    "date": "2026-12-07 16:59",
+    "date": "2026-12-07 18:52",
     "terrestrial": [
         {
             "rank": "1",
@@ -51,13 +51,13 @@
         },
         {
             "rank": "9",
-            "program": "KBS뉴스(12:00)",
+            "program": "KBS9시뉴스",
             "channel": "KBS1",
             "rate": "4.5"
         },
         {
             "rank": "9",
-            "program": "KBS9시뉴스",
+            "program": "KBS뉴스(12:00)",
             "channel": "KBS1",
             "rate": "4.5"
         },
@@ -105,8 +105,8 @@
         },
         {
             "rank": "18",
-            "program": "탐사기획스트레이트",
-            "channel": "MBC",
+            "program": "TV쇼진품명품",
+            "channel": "KBS1",
             "rate": "3.1"
         },
         {
@@ -117,8 +117,8 @@
         },
         {
             "rank": "18",
-            "program": "TV쇼진품명품",
-            "channel": "KBS1",
+            "program": "탐사기획스트레이트",
+            "channel": "MBC",
             "rate": "3.1"
         }
     ],
@@ -227,14 +227,14 @@
         },
         {
             "rank": "18",
-            "program": "신의구슬<재>",
-            "channel": "JTBC",
+            "program": "시사팩트플러스",
+            "channel": "TV CHOSUN",
             "rate": "0.9"
         },
         {
             "rank": "18",
-            "program": "시사팩트플러스",
-            "channel": "TV CHOSUN",
+            "program": "신의구슬<재>",
+            "channel": "JTBC",
             "rate": "0.9"
         },
         {
