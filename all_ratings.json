@@ -88197,7 +88197,7 @@
         ]
     },
     "2026-12-08": {
-        "date": "2026-12-08 17:11",
+        "date": "2026-12-08 19:52",
         "terrestrial": [
             {
                 "rank": "1",
@@ -88267,14 +88267,14 @@
             },
             {
                 "rank": "12",
-                "program": "우리말겨루기",
-                "channel": "KBS1",
+                "program": "우리들의발라드2-1부",
+                "channel": "SBS",
                 "rate": "4.1"
             },
             {
                 "rank": "12",
-                "program": "우리들의발라드2-1부",
-                "channel": "SBS",
+                "program": "우리말겨루기",
+                "channel": "KBS1",
                 "rate": "4.1"
             },
             {
@@ -88297,26 +88297,26 @@
             },
             {
                 "rank": "17",
-                "program": "KBS뉴스7",
-                "channel": "KBS1",
-                "rate": "3.1"
-            },
-            {
-                "rank": "17",
                 "program": "KBS뉴스930",
                 "channel": "KBS1",
                 "rate": "3.1"
             },
             {
-                "rank": "19",
-                "program": "다큐3일",
-                "channel": "KBS2",
-                "rate": "3"
+                "rank": "17",
+                "program": "KBS뉴스7",
+                "channel": "KBS1",
+                "rate": "3.1"
             },
             {
                 "rank": "19",
                 "program": "KBS뉴스5",
                 "channel": "KBS1",
+                "rate": "3"
+            },
+            {
+                "rank": "19",
+                "program": "다큐3일",
+                "channel": "KBS2",
                 "rate": "3"
             }
         ],
