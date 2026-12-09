@@ -88566,7 +88566,7 @@
         ]
     },
     "2026-12-09": {
-        "date": "2026-12-09 16:40",
+        "date": "2026-12-09 20:12",
         "terrestrial": [
             {
                 "rank": "1",
@@ -88588,13 +88588,13 @@
             },
             {
                 "rank": "4",
-                "program": "아침마당",
+                "program": "6시내고향",
                 "channel": "KBS1",
                 "rate": "6.2"
             },
             {
                 "rank": "4",
-                "program": "6시내고향",
+                "program": "아침마당",
                 "channel": "KBS1",
                 "rate": "6.2"
             },
@@ -88862,14 +88862,14 @@
             },
             {
                 "rank": "9",
-                "program": "크래시2",
-                "channel": "ENA",
+                "program": "두번째시그널",
+                "channel": "tvN",
                 "rate": "1.11"
             },
             {
                 "rank": "9",
-                "program": "두번째시그널",
-                "channel": "tvN",
+                "program": "크래시2",
+                "channel": "ENA",
                 "rate": "1.11"
             },
             {
