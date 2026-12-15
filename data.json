@@ -1,369 +1,369 @@
 {
-    "date": "2026-12-15 00:42",
+    "date": "2026-12-16 01:47",
     "terrestrial": [
         {
             "rank": "1",
-            "program": "사랑이온다",
-            "channel": "KBS2",
-            "rate": "18.1"
+            "program": "엄마가미쳤어요",
+            "channel": "KBS1",
+            "rate": "11.7"
         },
         {
             "rank": "2",
-            "program": "미운우리새끼다시쓰는육아일기",
-            "channel": "SBS",
-            "rate": "9.1"
+            "program": "욕망의덫",
+            "channel": "KBS2",
+            "rate": "9.2"
         },
         {
             "rank": "3",
-            "program": "1박2일",
-            "channel": "KBS2",
-            "rate": "7.8"
+            "program": "인간극장",
+            "channel": "KBS1",
+            "rate": "7.4"
         },
         {
             "rank": "4",
-            "program": "전국노래자랑",
+            "program": "KBS9시뉴스",
             "channel": "KBS1",
-            "rate": "6.5"
+            "rate": "6.9"
         },
         {
             "rank": "5",
-            "program": "신인감독김연경2",
-            "channel": "MBC",
-            "rate": "5.1"
+            "program": "6시내고향",
+            "channel": "KBS1",
+            "rate": "6.3"
         },
         {
-            "rank": "5",
-            "program": "문무",
-            "channel": "KBS2",
-            "rate": "5.1"
+            "rank": "6",
+            "program": "아침마당",
+            "channel": "KBS1",
+            "rate": "5.5"
         },
         {
             "rank": "7",
-            "program": "TV동물농장",
-            "channel": "SBS",
-            "rate": "4.8"
+            "program": "가족관계증명서",
+            "channel": "MBC",
+            "rate": "5.4"
         },
         {
-            "rank": "8",
-            "program": "KBS9시뉴스",
+            "rank": "7",
+            "program": "가요무대",
+            "channel": "KBS1",
+            "rate": "5.4"
+        },
+        {
+            "rank": "9",
+            "program": "우리들의발라드2-2부",
+            "channel": "SBS",
+            "rate": "5"
+        },
+        {
+            "rank": "9",
+            "program": "MBC뉴스데스크",
+            "channel": "MBC",
+            "rate": "5"
+        },
+        {
+            "rank": "11",
+            "program": "KBS뉴스광장2부",
             "channel": "KBS1",
             "rate": "4.6"
         },
         {
-            "rank": "9",
-            "program": "복면가왕황금마스크",
-            "channel": "MBC",
+            "rank": "12",
+            "program": "우리말겨루기",
+            "channel": "KBS1",
             "rate": "4.4"
         },
         {
-            "rank": "10",
-            "program": "사장님귀는당나귀귀",
-            "channel": "KBS2",
-            "rate": "4.3"
-        },
-        {
-            "rank": "10",
-            "program": "KBS뉴스(12:00)",
-            "channel": "KBS1",
-            "rate": "4.3"
-        },
-        {
-            "rank": "12",
-            "program": "MBC뉴스데스크",
-            "channel": "MBC",
-            "rate": "4.2"
-        },
-        {
             "rank": "13",
-            "program": "런닝맨",
+            "program": "우리들의발라드2-1부",
             "channel": "SBS",
-            "rate": "4"
+            "rate": "4.1"
         },
         {
             "rank": "14",
-            "program": "KBS뉴스(19:00)",
-            "channel": "KBS1",
-            "rate": "3.6"
-        },
-        {
-            "rank": "15",
-            "program": "이슈PICK쌤과함께",
-            "channel": "KBS1",
-            "rate": "3.5"
-        },
-        {
-            "rank": "15",
-            "program": "살림하는남자들<재>",
-            "channel": "KBS2",
-            "rate": "3.5"
-        },
-        {
-            "rank": "17",
-            "program": "탐사기획스트레이트",
+            "program": "오은영리포트결혼지옥",
             "channel": "MBC",
-            "rate": "3.4"
+            "rate": "4"
+        },
+        {
+            "rank": "15",
+            "program": "KBS뉴스7",
+            "channel": "KBS1",
+            "rate": "3.8"
+        },
+        {
+            "rank": "15",
+            "program": "2TV생생정보",
+            "channel": "KBS2",
+            "rate": "3.8"
+        },
+        {
+            "rank": "15",
+            "program": "KBS뉴스930",
+            "channel": "KBS1",
+            "rate": "3.8"
         },
         {
             "rank": "18",
-            "program": "한국인의밥상<재>",
-            "channel": "KBS1",
-            "rate": "3.3"
+            "program": "생활의달인",
+            "channel": "SBS",
+            "rate": "3.2"
         },
         {
-            "rank": "18",
-            "program": "열린음악회",
-            "channel": "KBS1",
-            "rate": "3.3"
+            "rank": "19",
+            "program": "다큐3일",
+            "channel": "KBS2",
+            "rate": "3.1"
         },
         {
             "rank": "20",
-            "program": "특파원보고세계는지금<재>",
-            "channel": "KBS1",
-            "rate": "3.1"
+            "program": "SBS8뉴스",
+            "channel": "SBS",
+            "rate": "3"
         }
     ],
     "comprehensive": [
         {
             "rank": "1",
-            "program": "신의구슬",
+            "program": "JTBC뉴스룸",
             "channel": "JTBC",
-            "rate": "5.66"
+            "rate": "3.22"
         },
         {
             "rank": "2",
-            "program": "냉장고를부탁해SINCE2014",
-            "channel": "JTBC",
-            "rate": "2.65"
+            "program": "탐정들의영업비밀",
+            "channel": "채널A",
+            "rate": "2.25"
         },
         {
             "rank": "3",
             "program": "뉴스A",
             "channel": "채널A",
-            "rate": "2.22"
+            "rate": "2.23"
         },
         {
             "rank": "4",
-            "program": "TV조선뉴스7",
-            "channel": "TV CHOSUN",
-            "rate": "2.18"
-        },
-        {
-            "rank": "5",
-            "program": "MBN뉴스센터",
-            "channel": "MBN",
+            "program": "뉴스TOP10",
+            "channel": "채널A",
             "rate": "2.14"
         },
         {
+            "rank": "5",
+            "program": "TV조선뉴스9",
+            "channel": "TV CHOSUN",
+            "rate": "2.07"
+        },
+        {
             "rank": "6",
-            "program": "뉴스TOP10",
+            "program": "김진의돌직구쇼",
             "channel": "채널A",
-            "rate": "1.78"
+            "rate": "1.94"
         },
         {
             "rank": "7",
-            "program": "이제만나러갑니다",
-            "channel": "채널A",
-            "rate": "1.5"
+            "program": "MBN뉴스와이드",
+            "channel": "MBN",
+            "rate": "1.82"
         },
         {
             "rank": "8",
-            "program": "JTBC뉴스룸",
-            "channel": "JTBC",
-            "rate": "1.49"
+            "program": "보도본부핫라인",
+            "channel": "TV CHOSUN",
+            "rate": "1.82"
         },
         {
             "rank": "9",
-            "program": "우리들의쇼10<재>",
+            "program": "나는자연인이다",
             "channel": "MBN",
-            "rate": "1.24"
+            "rate": "1.74"
         },
         {
             "rank": "10",
-            "program": "신의구슬<재>",
+            "program": "사건반장",
             "channel": "JTBC",
-            "rate": "1.22"
+            "rate": "1.62"
         },
         {
             "rank": "11",
-            "program": "미스트롯포유<재>",
-            "channel": "TV CHOSUN",
-            "rate": "1.19"
+            "program": "THE펀치더펀하고더치열하게",
+            "channel": "MBN",
+            "rate": "1.54"
         },
         {
             "rank": "12",
-            "program": "시사팩트플러스",
-            "channel": "TV CHOSUN",
-            "rate": "1.17"
+            "program": "MBN뉴스7",
+            "channel": "MBN",
+            "rate": "1.41"
         },
         {
             "rank": "13",
-            "program": "시사스페셜",
+            "program": "아침엔매일경제",
             "channel": "MBN",
-            "rate": "1.17"
+            "rate": "1.38"
         },
         {
             "rank": "14",
-            "program": "미스앤미스터불타는금요일<재>",
+            "program": "시사팩트오늘",
             "channel": "TV CHOSUN",
-            "rate": "1.15"
+            "rate": "1.34"
         },
         {
             "rank": "15",
-            "program": "탐정들의영업비밀<재>",
+            "program": "뉴스ALIVE",
             "channel": "채널A",
-            "rate": "1.03"
+            "rate": "1.25"
         },
         {
             "rank": "16",
-            "program": "엄마의봄날",
+            "program": "이가혁라이브",
+            "channel": "JTBC",
+            "rate": "1.19"
+        },
+        {
+            "rank": "17",
+            "program": "신통방통",
             "channel": "TV CHOSUN",
             "rate": "0.96"
         },
         {
-            "rank": "17",
-            "program": "한블리한문철의블랙박스리뷰<재>",
-            "channel": "JTBC",
-            "rate": "0.84"
-        },
-        {
             "rank": "18",
-            "program": "냉장고를부탁해SINCE2014<재>",
+            "program": "신의구슬<재>",
             "channel": "JTBC",
-            "rate": "0.83"
+            "rate": "0.89"
         },
         {
             "rank": "19",
-            "program": "휴먼다큐(사노라면)",
-            "channel": "MBN",
-            "rate": "0.83"
+            "program": "TV조선뉴스퍼레이드",
+            "channel": "TV CHOSUN",
+            "rate": "0.74"
         },
         {
             "rank": "20",
-            "program": "신의구슬<재>",
-            "channel": "JTBC",
-            "rate": "0.81"
+            "program": "속풀이쇼동치미<재>",
+            "channel": "MBN",
+            "rate": "0.7"
         }
     ],
     "cable": [
         {
             "rank": "1",
-            "program": "TVN토일드라마(기프트)",
+            "program": "두번째시그널",
             "channel": "tvN",
-            "rate": "6.96"
+            "rate": "4.93"
         },
         {
             "rank": "2",
-            "program": "보검매직컬2",
-            "channel": "tvN",
-            "rate": "2.35"
+            "program": "크래시2",
+            "channel": "ENA",
+            "rate": "3.74"
         },
         {
             "rank": "3",
-            "program": "티빙오리지널대리수능",
+            "program": "벌거벗은세계사",
             "channel": "tvN",
-            "rate": "2.04"
+            "rate": "2.06"
         },
         {
             "rank": "4",
-            "program": "뉴스와이드(07:50)",
-            "channel": "YTN",
-            "rate": "1.91"
+            "program": "크래시2",
+            "channel": "ENA",
+            "rate": "1.43"
         },
         {
             "rank": "5",
-            "program": "와이드08",
-            "channel": "연합뉴스TV",
-            "rate": "1.89"
-        },
-        {
-            "rank": "6",
-            "program": "명품리포트맥",
-            "channel": "연합뉴스TV",
-            "rate": "1.79"
-        },
-        {
-            "rank": "7",
-            "program": "티빙오리지널대리수능",
-            "channel": "tvN",
-            "rate": "1.53"
-        },
-        {
-            "rank": "8",
-            "program": "뉴스와이드(09:50)",
+            "program": "뉴스UP",
             "channel": "YTN",
-            "rate": "1.52"
-        },
-        {
-            "rank": "9",
-            "program": "TVN토일드라마(기프트)",
-            "channel": "tvN",
-            "rate": "1.37"
-        },
-        {
-            "rank": "10",
-            "program": "연합뉴스TV뉴스10",
-            "channel": "연합뉴스TV",
-            "rate": "1.31"
-        },
-        {
-            "rank": "11",
-            "program": "뉴스와이드(15:50)",
-            "channel": "YTN",
-            "rate": "1.24"
-        },
-        {
-            "rank": "12",
-            "program": "뉴스와이드(17:50)",
-            "channel": "YTN",
-            "rate": "1.23"
-        },
-        {
-            "rank": "13",
-            "program": "뉴스START3부",
-            "channel": "YTN",
-            "rate": "1.18"
-        },
-        {
-            "rank": "14",
-            "program": "뉴스오늘3부",
-            "channel": "연합뉴스TV",
-            "rate": "1.17"
-        },
-        {
-            "rank": "15",
-            "program": "TVN토일드라마(기프트)",
-            "channel": "tvN",
             "rate": "1.15"
         },
         {
+            "rank": "6",
+            "program": "계약결혼",
+            "channel": "KBS JOY",
+            "rate": "1.14"
+        },
+        {
+            "rank": "6",
+            "program": "뉴스START3부",
+            "channel": "YTN",
+            "rate": "1.14"
+        },
+        {
+            "rank": "8",
+            "program": "뉴스퀘어10AM",
+            "channel": "YTN",
+            "rate": "1.11"
+        },
+        {
+            "rank": "9",
+            "program": "보검매직컬2",
+            "channel": "tvN",
+            "rate": "1.11"
+        },
+        {
+            "rank": "10",
+            "program": "뉴스1번지",
+            "channel": "연합뉴스TV",
+            "rate": "1.09"
+        },
+        {
+            "rank": "11",
+            "program": "뉴스워치",
+            "channel": "연합뉴스TV",
+            "rate": "1.05"
+        },
+        {
+            "rank": "12",
+            "program": "뉴스PLUS",
+            "channel": "YTN",
+            "rate": "1.03"
+        },
+        {
+            "rank": "13",
+            "program": "뉴스센터",
+            "channel": "연합뉴스TV",
+            "rate": "1.03"
+        },
+        {
+            "rank": "14",
+            "program": "라이브투데이1부",
+            "channel": "연합뉴스TV",
+            "rate": "1.02"
+        },
+        {
+            "rank": "15",
+            "program": "뉴스퀘어8PM",
+            "channel": "YTN",
+            "rate": "1"
+        },
+        {
             "rank": "16",
-            "program": "2026/2027V리그여자부",
-            "channel": "SBS Sports",
-            "rate": "1.13"
+            "program": "뉴스NOW",
+            "channel": "YTN",
+            "rate": "1"
         },
         {
             "rank": "17",
-            "program": "유퀴즈온더블럭",
-            "channel": "tvN",
-            "rate": "1.08"
+            "program": "뉴스START2부",
+            "channel": "YTN",
+            "rate": "0.99"
         },
         {
             "rank": "18",
-            "program": "와이드11",
-            "channel": "연합뉴스TV",
-            "rate": "1.07"
+            "program": "계약결혼",
+            "channel": "MBC every1",
+            "rate": "0.99"
         },
         {
             "rank": "19",
-            "program": "와이드17",
-            "channel": "연합뉴스TV",
-            "rate": "1.01"
+            "program": "신의구슬",
+            "channel": "ENA",
+            "rate": "0.94"
         },
         {
             "rank": "20",
-            "program": "사랑이온다",
-            "channel": "KBS드라마",
-            "rate": "1"
+            "program": "뉴스잇",
+            "channel": "연합뉴스TV",
+            "rate": "0.94"
         }
     ]
 }
