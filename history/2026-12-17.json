@@ -1,5 +1,5 @@
 {
-    "date": "2026-12-17 12:14",
+    "date": "2026-12-17 14:45",
     "terrestrial": [
         {
             "rank": "1",
@@ -283,13 +283,13 @@
         },
         {
             "rank": "7",
-            "program": "뉴스NOW",
+            "program": "뉴스ON",
             "channel": "YTN",
             "rate": "1.15"
         },
         {
             "rank": "7",
-            "program": "뉴스ON",
+            "program": "뉴스NOW",
             "channel": "YTN",
             "rate": "1.15"
         },
@@ -337,13 +337,13 @@
         },
         {
             "rank": "16",
-            "program": "뉴스잇",
+            "program": "라이브투데이1부",
             "channel": "연합뉴스TV",
             "rate": "1"
         },
         {
             "rank": "16",
-            "program": "라이브투데이1부",
+            "program": "뉴스잇",
             "channel": "연합뉴스TV",
             "rate": "1"
         },
