@@ -1,5 +1,5 @@
 {
-    "date": "2026-12-18 14:13",
+    "date": "2026-12-18 15:39",
     "terrestrial": [
         {
             "rank": "1",
@@ -81,6 +81,12 @@
         },
         {
             "rank": "14",
+            "program": "신상출시편스토랑",
+            "channel": "KBS2",
+            "rate": "3.1"
+        },
+        {
+            "rank": "14",
             "program": "KBS뉴스930",
             "channel": "KBS1",
             "rate": "3.1"
@@ -92,12 +98,6 @@
             "rate": "3.1"
         },
         {
-            "rank": "14",
-            "program": "신상출시편스토랑",
-            "channel": "KBS2",
-            "rate": "3.1"
-        },
-        {
             "rank": "17",
             "program": "다큐인사이트(그랑마에스트로멕시코의별이지다)",
             "channel": "KBS1",
@@ -105,13 +105,13 @@
         },
         {
             "rank": "18",
-            "program": "KBS뉴스5",
+            "program": "동물의왕국",
             "channel": "KBS1",
             "rate": "2.8"
         },
         {
             "rank": "18",
-            "program": "동물의왕국",
+            "program": "KBS뉴스5",
             "channel": "KBS1",
             "rate": "2.8"
         },
