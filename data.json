@@ -1,369 +1,369 @@
 {
-    "date": "2026-12-17 16:20",
+    "date": "2026-12-18 11:17",
     "terrestrial": [
         {
             "rank": "1",
             "program": "엄마가미쳤어요",
             "channel": "KBS1",
-            "rate": "11.7"
+            "rate": "11.9"
         },
         {
             "rank": "2",
             "program": "욕망의덫",
             "channel": "KBS2",
-            "rate": "8.4"
+            "rate": "8.9"
         },
         {
             "rank": "3",
             "program": "인간극장",
             "channel": "KBS1",
-            "rate": "7.3"
+            "rate": "7.2"
         },
         {
             "rank": "4",
-            "program": "아침마당",
-            "channel": "KBS1",
-            "rate": "6.7"
-        },
-        {
-            "rank": "5",
-            "program": "6시내고향",
-            "channel": "KBS1",
-            "rate": "6.5"
-        },
-        {
-            "rank": "5",
             "program": "KBS9시뉴스",
             "channel": "KBS1",
-            "rate": "6.5"
+            "rate": "6.6"
         },
         {
-            "rank": "7",
-            "program": "MBC뉴스데스크",
-            "channel": "MBC",
-            "rate": "5.3"
-        },
-        {
-            "rank": "7",
+            "rank": "5",
             "program": "가족관계증명서",
             "channel": "MBC",
-            "rate": "5.3"
+            "rate": "5.4"
+        },
+        {
+            "rank": "6",
+            "program": "6시내고향",
+            "channel": "KBS1",
+            "rate": "5.2"
+        },
+        {
+            "rank": "7",
+            "program": "아침마당",
+            "channel": "KBS1",
+            "rate": "5.1"
+        },
+        {
+            "rank": "8",
+            "program": "한국인의밥상",
+            "channel": "KBS1",
+            "rate": "4.7"
         },
         {
             "rank": "9",
-            "program": "KBS뉴스930",
+            "program": "KBS뉴스광장2부",
             "channel": "KBS1",
-            "rate": "4.3"
+            "rate": "4.5"
         },
         {
             "rank": "10",
-            "program": "나인투식스",
-            "channel": "SBS",
-            "rate": "4.2"
+            "program": "MBC뉴스데스크",
+            "channel": "MBC",
+            "rate": "4.3"
         },
         {
             "rank": "11",
-            "program": "KBS뉴스광장2부",
-            "channel": "KBS1",
-            "rate": "4.1"
+            "program": "2TV생생정보",
+            "channel": "KBS2",
+            "rate": "3.7"
         },
         {
             "rank": "12",
             "program": "KBS뉴스7",
             "channel": "KBS1",
-            "rate": "3.7"
+            "rate": "3.4"
         },
         {
-            "rank": "12",
-            "program": "동물의왕국",
-            "channel": "KBS1",
-            "rate": "3.7"
-        },
-        {
-            "rank": "14",
-            "program": "2TV생생정보",
-            "channel": "KBS2",
-            "rate": "3.6"
-        },
-        {
-            "rank": "15",
-            "program": "황신혜의같이삽시다",
-            "channel": "KBS1",
-            "rate": "3.5"
-        },
-        {
-            "rank": "16",
-            "program": "SBS8뉴스",
+            "rank": "13",
+            "program": "나인투식스",
             "channel": "SBS",
             "rate": "3.3"
         },
         {
-            "rank": "16",
-            "program": "생로병사의비밀",
-            "channel": "KBS1",
-            "rate": "3.3"
-        },
-        {
-            "rank": "18",
-            "program": "황금어장라디오스타",
+            "rank": "14",
+            "program": "실화탐사대",
             "channel": "MBC",
             "rate": "3.1"
         },
         {
-            "rank": "19",
-            "program": "KBS뉴스5",
+            "rank": "14",
+            "program": "KBS뉴스930",
+            "channel": "KBS1",
+            "rate": "3.1"
+        },
+        {
+            "rank": "14",
+            "program": "신상출시편스토랑",
+            "channel": "KBS2",
+            "rate": "3.1"
+        },
+        {
+            "rank": "17",
+            "program": "다큐인사이트(그랑마에스트로멕시코의별이지다)",
             "channel": "KBS1",
             "rate": "2.9"
+        },
+        {
+            "rank": "18",
+            "program": "동물의왕국",
+            "channel": "KBS1",
+            "rate": "2.8"
+        },
+        {
+            "rank": "18",
+            "program": "KBS뉴스5",
+            "channel": "KBS1",
+            "rate": "2.8"
         },
         {
             "rank": "20",
             "program": "무엇이든물어보세요",
             "channel": "KBS1",
-            "rate": "2.8"
+            "rate": "2.7"
         }
     ],
     "comprehensive": [
         {
             "rank": "1",
-            "program": "JTBC뉴스룸",
-            "channel": "JTBC",
-            "rate": "2.78"
+            "program": "미스터트롯4-2부",
+            "channel": "TV CHOSUN",
+            "rate": "10.65"
         },
         {
             "rank": "2",
-            "program": "악인취재기",
-            "channel": "JTBC",
-            "rate": "2.61"
+            "program": "미스터트롯4-3부",
+            "channel": "TV CHOSUN",
+            "rate": "9.37"
         },
         {
             "rank": "3",
-            "program": "TV조선뉴스9",
+            "program": "미스터트롯4-1부",
             "channel": "TV CHOSUN",
-            "rate": "2.53"
+            "rate": "8.96"
         },
         {
             "rank": "4",
-            "program": "뉴스A",
-            "channel": "채널A",
-            "rate": "2.29"
+            "program": "이혼숙려캠프",
+            "channel": "JTBC",
+            "rate": "3.24"
         },
         {
             "rank": "5",
-            "program": "사건반장",
+            "program": "JTBC뉴스룸",
             "channel": "JTBC",
-            "rate": "2.16"
+            "rate": "2.85"
         },
         {
             "rank": "6",
-            "program": "보도본부핫라인",
-            "channel": "TV CHOSUN",
-            "rate": "1.92"
+            "program": "뉴스A",
+            "channel": "채널A",
+            "rate": "2.49"
         },
         {
             "rank": "7",
-            "program": "MBN뉴스와이드",
-            "channel": "MBN",
-            "rate": "1.92"
+            "program": "TV조선뉴스9",
+            "channel": "TV CHOSUN",
+            "rate": "2.45"
         },
         {
             "rank": "8",
-            "program": "THE펀치더펀하고더치열하게",
-            "channel": "MBN",
-            "rate": "1.81"
+            "program": "김진의돌직구쇼",
+            "channel": "채널A",
+            "rate": "2.06"
         },
         {
             "rank": "9",
             "program": "뉴스TOP10",
             "channel": "채널A",
-            "rate": "1.78"
+            "rate": "2"
         },
         {
             "rank": "10",
-            "program": "김진의돌직구쇼",
-            "channel": "채널A",
-            "rate": "1.61"
+            "program": "특종세상",
+            "channel": "MBN",
+            "rate": "1.95"
         },
         {
             "rank": "11",
-            "program": "시사팩트오늘",
-            "channel": "TV CHOSUN",
-            "rate": "1.55"
+            "program": "사건반장",
+            "channel": "JTBC",
+            "rate": "1.91"
         },
         {
             "rank": "12",
-            "program": "MBN뉴스7",
-            "channel": "MBN",
-            "rate": "1.41"
+            "program": "보도본부핫라인",
+            "channel": "TV CHOSUN",
+            "rate": "1.91"
         },
         {
             "rank": "13",
-            "program": "뉴스ALIVE",
-            "channel": "채널A",
-            "rate": "1.39"
+            "program": "MBN뉴스와이드",
+            "channel": "MBN",
+            "rate": "1.72"
         },
         {
             "rank": "14",
-            "program": "아침엔매일경제",
+            "program": "THE펀치더펀하고더치열하게",
             "channel": "MBN",
-            "rate": "1.28"
+            "rate": "1.67"
         },
         {
             "rank": "15",
-            "program": "개와늑대의시간2",
-            "channel": "채널A",
-            "rate": "1.12"
+            "program": "MBN뉴스7",
+            "channel": "MBN",
+            "rate": "1.47"
         },
         {
             "rank": "16",
-            "program": "이가혁라이브",
-            "channel": "JTBC",
-            "rate": "1.1"
+            "program": "시사팩트오늘",
+            "channel": "TV CHOSUN",
+            "rate": "1.44"
         },
         {
             "rank": "17",
-            "program": "판도라",
+            "program": "아침엔매일경제",
             "channel": "MBN",
-            "rate": "0.89"
+            "rate": "1.35"
         },
         {
             "rank": "18",
-            "program": "보스의노골적취향",
+            "program": "나는자연인이다<재>",
             "channel": "MBN",
-            "rate": "0.85"
+            "rate": "1.13"
         },
         {
             "rank": "19",
-            "program": "스피드퀸쇼트트랙2부",
-            "channel": "TV CHOSUN",
-            "rate": "0.82"
+            "program": "뉴스ALIVE1부",
+            "channel": "채널A",
+            "rate": "1.03"
         },
         {
             "rank": "20",
-            "program": "신통방통",
-            "channel": "TV CHOSUN",
-            "rate": "0.81"
+            "program": "보스의노골적취향",
+            "channel": "MBN",
+            "rate": "0.99"
         }
     ],
     "cable": [
         {
             "rank": "1",
-            "program": "유퀴즈온더블럭",
+            "program": "피땀눈물쇼트트랙도전기무쇠소녀단3",
             "channel": "tvN",
-            "rate": "3.74"
+            "rate": "2.26"
         },
         {
             "rank": "2",
-            "program": "나는SOLO",
-            "channel": "ENA",
-            "rate": "2.12"
-        },
-        {
-            "rank": "3",
-            "program": "나는SOLO",
-            "channel": "SBS Plus",
-            "rate": "1.92"
-        },
-        {
-            "rank": "4",
-            "program": "두번째시그널",
-            "channel": "tvN",
-            "rate": "1.38"
-        },
-        {
-            "rank": "5",
-            "program": "뉴스UP",
-            "channel": "YTN",
-            "rate": "1.27"
-        },
-        {
-            "rank": "6",
             "program": "뜨거운안녕",
             "channel": "tvN",
             "rate": "1.24"
         },
         {
-            "rank": "7",
-            "program": "뉴스ON",
-            "channel": "YTN",
-            "rate": "1.15"
+            "rank": "3",
+            "program": "나는SOLO그후사랑은계속된다",
+            "channel": "ENA",
+            "rate": "1.16"
         },
         {
-            "rank": "7",
-            "program": "뉴스NOW",
-            "channel": "YTN",
-            "rate": "1.15"
+            "rank": "4",
+            "program": "라이브투데이1부",
+            "channel": "연합뉴스TV",
+            "rate": "1.13"
         },
         {
-            "rank": "9",
-            "program": "뉴스START3부",
-            "channel": "YTN",
-            "rate": "1.14"
-        },
-        {
-            "rank": "10",
-            "program": "뉴스퀘어10AM",
-            "channel": "YTN",
+            "rank": "5",
+            "program": "뉴스잇",
+            "channel": "연합뉴스TV",
             "rate": "1.11"
         },
         {
-            "rank": "11",
-            "program": "뉴스투나잇",
-            "channel": "연합뉴스TV",
-            "rate": "1.09"
+            "rank": "6",
+            "program": "뉴스퀘어10AM",
+            "channel": "YTN",
+            "rate": "1.1"
         },
         {
-            "rank": "12",
-            "program": "2026/2027V리그여자부",
-            "channel": "KBSN스포츠",
-            "rate": "1.09"
-        },
-        {
-            "rank": "13",
-            "program": "뉴스센터",
+            "rank": "7",
+            "program": "뉴스프라임",
             "channel": "연합뉴스TV",
             "rate": "1.06"
         },
         {
-            "rank": "14",
-            "program": "뉴스퀘어8PM",
-            "channel": "YTN",
-            "rate": "1.04"
+            "rank": "8",
+            "program": "뉴스센터",
+            "channel": "연합뉴스TV",
+            "rate": "1.05"
         },
         {
-            "rank": "15",
-            "program": "뉴스1번지",
-            "channel": "연합뉴스TV",
+            "rank": "9",
+            "program": "뉴스ON",
+            "channel": "YTN",
+            "rate": "1.03"
+        },
+        {
+            "rank": "10",
+            "program": "뉴스UP",
+            "channel": "YTN",
             "rate": "1.02"
         },
         {
-            "rank": "16",
-            "program": "뉴스잇",
+            "rank": "11",
+            "program": "라이브투데이2부",
             "channel": "연합뉴스TV",
-            "rate": "1"
+            "rate": "0.99"
+        },
+        {
+            "rank": "12",
+            "program": "뉴스1번지",
+            "channel": "연합뉴스TV",
+            "rate": "0.93"
+        },
+        {
+            "rank": "13",
+            "program": "뉴스START3부",
+            "channel": "YTN",
+            "rate": "0.93"
+        },
+        {
+            "rank": "14",
+            "program": "나는SOLO그후사랑은계속된다",
+            "channel": "SBS Plus",
+            "rate": "0.9"
+        },
+        {
+            "rank": "15",
+            "program": "뉴스포커스",
+            "channel": "연합뉴스TV",
+            "rate": "0.9"
         },
         {
             "rank": "16",
-            "program": "라이브투데이1부",
+            "program": "뉴스워치",
             "channel": "연합뉴스TV",
-            "rate": "1"
+            "rate": "0.84"
+        },
+        {
+            "rank": "17",
+            "program": "뉴스리뷰",
+            "channel": "연합뉴스TV",
+            "rate": "0.84"
         },
         {
             "rank": "18",
-            "program": "크래시2",
-            "channel": "ENA",
-            "rate": "0.96"
+            "program": "뉴스PLUS",
+            "channel": "YTN",
+            "rate": "0.83"
         },
         {
             "rank": "19",
-            "program": "뉴스리뷰",
-            "channel": "연합뉴스TV",
-            "rate": "0.95"
+            "program": "뉴스퀘어8PM",
+            "channel": "YTN",
+            "rate": "0.83"
         },
         {
             "rank": "20",
-            "program": "뉴스START2부",
-            "channel": "YTN",
-            "rate": "0.94"
+            "program": "출발600",
+            "channel": "연합뉴스TV",
+            "rate": "0.82"
         }
     ]
 }
