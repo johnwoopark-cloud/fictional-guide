@@ -1,5 +1,5 @@
 {
-    "date": "2026-12-21 14:29",
+    "date": "2026-12-21 16:18",
     "terrestrial": [
         {
             "rank": "1",
@@ -111,14 +111,14 @@
         },
         {
             "rank": "19",
-            "program": "SBS8뉴스",
-            "channel": "SBS",
+            "program": "TV쇼진품명품",
+            "channel": "KBS1",
             "rate": "3"
         },
         {
             "rank": "19",
-            "program": "TV쇼진품명품",
-            "channel": "KBS1",
+            "program": "SBS8뉴스",
+            "channel": "SBS",
             "rate": "3"
         }
     ],
@@ -215,14 +215,14 @@
         },
         {
             "rank": "16",
-            "program": "신의구슬<재>",
-            "channel": "JTBC",
+            "program": "속풀이쇼동치미스페셜",
+            "channel": "MBN",
             "rate": "0.74"
         },
         {
             "rank": "16",
-            "program": "속풀이쇼동치미스페셜",
-            "channel": "MBN",
+            "program": "신의구슬<재>",
+            "channel": "JTBC",
             "rate": "0.74"
         },
         {
