@@ -92637,7 +92637,7 @@
         ]
     },
     "2026-12-22": {
-        "date": "2026-12-22 15:38",
+        "date": "2026-12-22 16:35",
         "terrestrial": [
             {
                 "rank": "1",
@@ -92707,14 +92707,14 @@
             },
             {
                 "rank": "12",
-                "program": "2TV생생정보",
-                "channel": "KBS2",
+                "program": "KBS뉴스7",
+                "channel": "KBS1",
                 "rate": "3.6"
             },
             {
                 "rank": "12",
-                "program": "KBS뉴스7",
-                "channel": "KBS1",
+                "program": "2TV생생정보",
+                "channel": "KBS2",
                 "rate": "3.6"
             },
             {
