@@ -93006,7 +93006,7 @@
         ]
     },
     "2026-12-23": {
-        "date": "2026-12-23 14:54",
+        "date": "2026-12-23 16:17",
         "terrestrial": [
             {
                 "rank": "1",
@@ -93028,13 +93028,13 @@
             },
             {
                 "rank": "4",
-                "program": "KBS9시뉴스",
+                "program": "6시내고향",
                 "channel": "KBS1",
                 "rate": "6.2"
             },
             {
                 "rank": "4",
-                "program": "6시내고향",
+                "program": "KBS9시뉴스",
                 "channel": "KBS1",
                 "rate": "6.2"
             },
@@ -93094,6 +93094,12 @@
             },
             {
                 "rank": "15",
+                "program": "동물의왕국",
+                "channel": "KBS1",
+                "rate": "3"
+            },
+            {
+                "rank": "15",
                 "program": "SBS8뉴스",
                 "channel": "SBS",
                 "rate": "3"
@@ -93101,12 +93107,6 @@
             {
                 "rank": "15",
                 "program": "KBS뉴스7",
-                "channel": "KBS1",
-                "rate": "3"
-            },
-            {
-                "rank": "15",
-                "program": "동물의왕국",
                 "channel": "KBS1",
                 "rate": "3"
             },
