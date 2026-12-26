@@ -93387,7 +93387,7 @@
         "cable": []
     },
     "2026-12-26": {
-        "date": "2026-12-26 11:58",
+        "date": "2026-12-26 14:46",
         "terrestrial": [
             {
                 "rank": "1",
@@ -93653,14 +93653,14 @@
             },
             {
                 "rank": "4",
-                "program": "뉴스와이드(11:50)",
-                "channel": "YTN",
+                "program": "연합뉴스TV뉴스13",
+                "channel": "연합뉴스TV",
                 "rate": "1.54"
             },
             {
                 "rank": "4",
-                "program": "연합뉴스TV뉴스13",
-                "channel": "연합뉴스TV",
+                "program": "뉴스와이드(11:50)",
+                "channel": "YTN",
                 "rate": "1.54"
             },
             {
