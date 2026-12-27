@@ -1,5 +1,5 @@
 {
-    "date": "2026-12-27 14:37",
+    "date": "2026-12-27 16:18",
     "terrestrial": [
         {
             "rank": "1",
@@ -39,14 +39,14 @@
         },
         {
             "rank": "7",
-            "program": "KBS뉴스(09:30)",
-            "channel": "KBS1",
+            "program": "MBC뉴스데스크",
+            "channel": "MBC",
             "rate": "4.6"
         },
         {
             "rank": "7",
-            "program": "MBC뉴스데스크",
-            "channel": "MBC",
+            "program": "KBS뉴스(09:30)",
+            "channel": "KBS1",
             "rate": "4.6"
         },
         {
@@ -117,7 +117,7 @@
         },
         {
             "rank": "20",
-            "program": "숨터스페셜",
+            "program": "2026KBS영상실록국제편",
             "channel": "KBS1",
             "rate": "2.9"
         }
