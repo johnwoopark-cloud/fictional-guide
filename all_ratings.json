@@ -93762,7 +93762,7 @@
         ]
     },
     "2026-12-28": {
-        "date": "2026-12-28 15:15",
+        "date": "2026-12-28 17:13",
         "terrestrial": [
             {
                 "rank": "1",
@@ -93826,14 +93826,14 @@
             },
             {
                 "rank": "11",
-                "program": "사장님귀는당나귀귀",
-                "channel": "KBS2",
+                "program": "MBC뉴스데스크",
+                "channel": "MBC",
                 "rate": "4.4"
             },
             {
                 "rank": "11",
-                "program": "MBC뉴스데스크",
-                "channel": "MBC",
+                "program": "사장님귀는당나귀귀",
+                "channel": "KBS2",
                 "rate": "4.4"
             },
             {
@@ -93850,14 +93850,14 @@
             },
             {
                 "rank": "15",
-                "program": "SBS8뉴스",
-                "channel": "SBS",
+                "program": "이슈PICK쌤과함께",
+                "channel": "KBS1",
                 "rate": "3.5"
             },
             {
                 "rank": "15",
-                "program": "이슈PICK쌤과함께",
-                "channel": "KBS1",
+                "program": "SBS8뉴스",
+                "channel": "SBS",
                 "rate": "3.5"
             },
             {
