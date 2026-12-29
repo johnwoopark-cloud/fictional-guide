@@ -1,5 +1,5 @@
 {
-    "date": "2026-12-29 15:59",
+    "date": "2026-12-29 17:22",
     "terrestrial": [
         {
             "rank": "1",
@@ -69,13 +69,13 @@
         },
         {
             "rank": "12",
-            "program": "우리말겨루기다문화청소년특집6부결선",
+            "program": "KBS뉴스7",
             "channel": "KBS1",
             "rate": "4.3"
         },
         {
             "rank": "12",
-            "program": "KBS뉴스7",
+            "program": "우리말겨루기다문화청소년특집6부결선",
             "channel": "KBS1",
             "rate": "4.3"
         },
@@ -111,14 +111,14 @@
         },
         {
             "rank": "19",
-            "program": "다큐3일",
-            "channel": "KBS2",
+            "program": "KBS뉴스5",
+            "channel": "KBS1",
             "rate": "2.9"
         },
         {
             "rank": "19",
-            "program": "KBS뉴스5",
-            "channel": "KBS1",
+            "program": "다큐3일",
+            "channel": "KBS2",
             "rate": "2.9"
         }
     ],
