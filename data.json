@@ -1,5 +1,5 @@
 {
-    "date": "2026-12-30 15:11",
+    "date": "2026-12-30 16:57",
     "terrestrial": [
         {
             "rank": "1",
@@ -87,13 +87,13 @@
         },
         {
             "rank": "15",
-            "program": "동물의왕국",
+            "program": "KBS뉴스7",
             "channel": "KBS1",
             "rate": "3.3"
         },
         {
             "rank": "15",
-            "program": "KBS뉴스7",
+            "program": "동물의왕국",
             "channel": "KBS1",
             "rate": "3.3"
         },
@@ -337,14 +337,14 @@
         },
         {
             "rank": "16",
-            "program": "TVN시네마러브액츄얼리",
-            "channel": "tvN",
+            "program": "뉴스1번지",
+            "channel": "연합뉴스TV",
             "rate": "0.99"
         },
         {
             "rank": "16",
-            "program": "뉴스1번지",
-            "channel": "연합뉴스TV",
+            "program": "TVN시네마러브액츄얼리",
+            "channel": "tvN",
             "rate": "0.99"
         },
         {
