@@ -94500,7 +94500,7 @@
         ]
     },
     "2026-12-30": {
-        "date": "2026-12-30 12:30",
+        "date": "2026-12-30 15:11",
         "terrestrial": [
             {
                 "rank": "1",
@@ -94838,14 +94838,14 @@
             },
             {
                 "rank": "16",
-                "program": "뉴스1번지",
-                "channel": "연합뉴스TV",
+                "program": "TVN시네마러브액츄얼리",
+                "channel": "tvN",
                 "rate": "0.99"
             },
             {
                 "rank": "16",
-                "program": "TVN시네마러브액츄얼리",
-                "channel": "tvN",
+                "program": "뉴스1번지",
+                "channel": "연합뉴스TV",
                 "rate": "0.99"
             },
             {
