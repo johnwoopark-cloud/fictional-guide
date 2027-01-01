@@ -1,5 +1,5 @@
 {
-    "date": "2027-01-01 12:47",
+    "date": "2027-01-01 15:44",
     "terrestrial": [
         {
             "rank": "1",
@@ -9,14 +9,14 @@
         },
         {
             "rank": "2",
-            "program": "2026SBS연기대상3부",
-            "channel": "SBS",
+            "program": "인간극장",
+            "channel": "KBS1",
             "rate": "7"
         },
         {
             "rank": "2",
-            "program": "인간극장",
-            "channel": "KBS1",
+            "program": "2026SBS연기대상3부",
+            "channel": "SBS",
             "rate": "7"
         },
         {
@@ -57,14 +57,14 @@
         },
         {
             "rank": "10",
-            "program": "MBC뉴스데스크",
-            "channel": "MBC",
+            "program": "한국인의밥상",
+            "channel": "KBS1",
             "rate": "4.4"
         },
         {
             "rank": "10",
-            "program": "한국인의밥상",
-            "channel": "KBS1",
+            "program": "MBC뉴스데스크",
+            "channel": "MBC",
             "rate": "4.4"
         },
         {
@@ -75,14 +75,14 @@
         },
         {
             "rank": "13",
-            "program": "KBS뉴스광장2부",
-            "channel": "KBS1",
+            "program": "2026KBS연기대상SINCE1987-2부",
+            "channel": "KBS2",
             "rate": "4.1"
         },
         {
             "rank": "13",
-            "program": "2026KBS연기대상SINCE1987-2부",
-            "channel": "KBS2",
+            "program": "KBS뉴스광장2부",
+            "channel": "KBS1",
             "rate": "4.1"
         },
         {
@@ -265,14 +265,14 @@
         },
         {
             "rank": "4",
-            "program": "뉴스UP",
-            "channel": "YTN",
+            "program": "라이브투데이1부",
+            "channel": "연합뉴스TV",
             "rate": "1.3"
         },
         {
             "rank": "4",
-            "program": "라이브투데이1부",
-            "channel": "연합뉴스TV",
+            "program": "뉴스UP",
+            "channel": "YTN",
             "rate": "1.3"
         },
         {
