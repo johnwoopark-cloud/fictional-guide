@@ -95607,7 +95607,7 @@
         ]
     },
     "2027-01-02": {
-        "date": "2027-01-02 12:28",
+        "date": "2027-01-02 15:00",
         "terrestrial": [
             {
                 "rank": "1",
@@ -95653,14 +95653,14 @@
             },
             {
                 "rank": "8",
-                "program": "KBS뉴스930",
-                "channel": "KBS1",
+                "program": "2TV생생정보",
+                "channel": "KBS2",
                 "rate": "5"
             },
             {
                 "rank": "8",
-                "program": "2TV생생정보",
-                "channel": "KBS2",
+                "program": "KBS뉴스930",
+                "channel": "KBS1",
                 "rate": "5"
             },
             {
@@ -95725,8 +95725,8 @@
             },
             {
                 "rank": "20",
-                "program": "각성미리보기",
-                "channel": "SBS",
+                "program": "2027대한민국을잇다",
+                "channel": "KBS1",
                 "rate": "2.7"
             }
         ],
@@ -95939,14 +95939,14 @@
             },
             {
                 "rank": "15",
-                "program": "연합뉴스TV뉴스13",
-                "channel": "연합뉴스TV",
+                "program": "두번째시그널",
+                "channel": "tvN",
                 "rate": "1.17"
             },
             {
                 "rank": "15",
-                "program": "두번째시그널",
-                "channel": "tvN",
+                "program": "연합뉴스TV뉴스13",
+                "channel": "연합뉴스TV",
                 "rate": "1.17"
             },
             {
