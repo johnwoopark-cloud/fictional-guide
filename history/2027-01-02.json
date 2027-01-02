@@ -1,5 +1,5 @@
 {
-    "date": "2027-01-02 15:00",
+    "date": "2027-01-02 16:46",
     "terrestrial": [
         {
             "rank": "1",
@@ -45,14 +45,14 @@
         },
         {
             "rank": "8",
-            "program": "2TV생생정보",
-            "channel": "KBS2",
+            "program": "KBS뉴스930",
+            "channel": "KBS1",
             "rate": "5"
         },
         {
             "rank": "8",
-            "program": "KBS뉴스930",
-            "channel": "KBS1",
+            "program": "2TV생생정보",
+            "channel": "KBS2",
             "rate": "5"
         },
         {
@@ -87,13 +87,13 @@
         },
         {
             "rank": "15",
-            "program": "KBS뉴스광장2부",
+            "program": "KBS뉴스(17:00)",
             "channel": "KBS1",
             "rate": "3.3"
         },
         {
             "rank": "15",
-            "program": "KBS뉴스(17:00)",
+            "program": "KBS뉴스광장2부",
             "channel": "KBS1",
             "rate": "3.3"
         },
